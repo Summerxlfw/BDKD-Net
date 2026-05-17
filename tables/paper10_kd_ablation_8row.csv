@@ -1,0 +1,9 @@
+variant,label,dev_dice_mean,dev_dice_std,dev_bf1_t3_mean,dev_bf1_t3_std,external_avg_dice,ext_CVC_ColonDB,ext_CVC_300,ext_ETIS,ext_BKAI,delta_dev_dice_vs_scratch,delta_external_avg_vs_scratch,delta_dev_bf1_vs_scratch
+scratch,Student scratch,0.9232,0.0042,0.7726,0.0129,0.8083,0.7613,0.8647,0.7876,0.8197,0.0,0.0,0.0
+response_KD,+A (response KD),0.9241,0.0041,0.7839,0.0086,0.8163,0.7707,0.8679,0.7985,0.8279,0.0009,0.0064,0.0113
+boundary_KD,+B (boundary KD),0.9328,0.0034,0.8003,0.0176,0.8137,0.762,0.8629,0.802,0.8278,0.0096,0.0094,0.0277
+detail_KD,+C (detail KD),0.9257,0.0019,0.7804,0.0054,0.8168,0.7618,0.8733,0.8032,0.829,0.0025,0.008,0.0078
+response_boundary_KD,+A+B,0.9293,,0.8116,,,,,,,0.0061,0.0162,0.039
+response_detail_KD,+A+C,0.9243,,0.7944,,,,,,,0.0011,0.0061,0.0218
+boundary_detail_KD,+B+C,0.9292,,0.7978,,,,,,,0.006,0.0114,0.0252
+BDKD_full,+A+B+C (full),0.9333,0.0024,0.8053,0.0065,0.8252,0.7738,0.8733,0.8142,0.8396,0.0101,0.0166,0.0327

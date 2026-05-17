@@ -1,0 +1,45 @@
+paper_id: 10
+track: BDKD-Net
+claim_boundary: public_reproducibility_config
+teacher:
+  backbone: pvt_v2_b2
+  decoder_dim: 128
+  frozen: true
+  checkpoint: checkpoints/teacher_locked.pth
+student:
+  backbone: pvt_v2_b0
+  decoder_dim: 64
+  smoke_backbone: same_interface_reduced_decoder
+adapter:
+  type: Partial_conv3
+  backups: [SHSABlock, AdditiveBlock_CGLU]
+  excluded_as_main_claim: [LFE, FDConv, SFSConv]
+train:
+  max_epoch: 80
+  early_stop_patience: 999
+  batch_size: 8
+kd:
+  boundary_probability_weight: 1.0
+  detail_feature_weight: 0.5
+  response_weight: 0.5
+  error_aware_gate: true
+variants:
+  - name: student_scratch
+    kd: false
+  - name: vanilla_kd
+    response_weight: 1.0
+  - name: boundary_probability_kd
+    boundary_probability_weight: 1.0
+  - name: detail_feature_alignment
+    detail_feature_weight: 1.0
+  - name: bdkd_full
+    boundary_probability_weight: 1.0
+    detail_feature_weight: 0.5
+    response_weight: 0.5
+    error_aware_gate: true
+metrics:
+  csv_source: eval_paper10_bdkd.csv
+  primary: [dice, iou, boundary_f1_t3, boundary_f1_t5, boundary_f1_t7, hd95_px]
+  efficiency: [params_m, flops_g, fps, peak_mem_mb]
+go_rule:
+  text: Full BDKD beats scratch by >=1.5pp Dice or retains >=97% teacher Dice with >=50% FLOP/parameter reduction; boundary retention beats vanilla KD.

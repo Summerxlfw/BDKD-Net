@@ -1,0 +1,11 @@
+Method,Params (M),GFLOPs,FPS,Dev Dice,Dev BF1@t=3,ColonDB,CVC-300,ETIS,BKAI,External Avg Dice,Notes
+"BDKD-Net (full, +A+B+C)",3.72,1.76,107.4,0.9333,0.8053,0.7738,0.8733,0.8142,0.8396,0.8252,Ours; compact student
+Student scratch,3.72,1.76,107.4,0.9232,0.7726,0.7613,0.8647,0.7876,0.8197,0.8083,Same architecture without KD
+MobileNetV2-UNet,3.06,1.38,195.6,0.8325,0.5990,N/A,N/A,N/A,N/A,N/A,Aggregate external result
+LRASPP-MobileNetV3-Large,3.22,0.98,173.9,0.9051,0.7835,0.6939,0.8653,0.5656,0.7476,0.7181,Five-seed compact baseline
+MobileNetV3-Large-UNet,4.24,4.55,109.1,0.9101,0.8043,0.6781,0.8575,0.5984,0.7516,0.7214,Unified evaluation
+PraNet,32.55,13.15,53.3,0.9761,N/A,0.7088,0.8784,0.5855,0.7835,0.7391,Official weights
+SANet,23.90,11.34,81.0,0.9489,N/A,0.7470,0.8908,0.7517,0.8320,0.8054,Official weights
+Polyp-PVT,25.11,10.02,52.3,0.9830,N/A,0.8105,0.9053,0.7260,0.8397,0.8204,Official weights
+CFANet,25.83,55.36,34.4,0.9697,N/A,0.7421,0.8963,0.6999,0.8380,0.7941,Official weights
+M2SNet,29.88,17.06,53.4,0.9702,N/A,N/A,N/A,N/A,N/A,N/A,Aggregate reference

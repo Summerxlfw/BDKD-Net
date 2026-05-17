@@ -1,0 +1,25 @@
+\begin{table*}[!t]
+\centering
+\caption{Main quantitative comparison. External Avg Dice is the mean over ColonDB, CVC-300, ETIS, and BKAI.}
+\label{tab:main_comparison}
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Params & GFLOPs & FPS & Dev Dice & Dev BF1 & Ext. Avg \\
+\midrule
+BDKD-Net & 3.72 & 1.76 & 107.4 & 0.9333 & 0.8053 & 0.8252 \\
+Student scratch & 3.72 & 1.76 & 107.4 & 0.9232 & 0.7726 & 0.8083 \\
+LRASPP-MV3-L & 3.22 & 0.98 & 173.9 & 0.9051 & 0.7835 & 0.7181 \\
+MV3-L-UNet & 4.24 & 4.55 & 109.1 & 0.9101 & 0.8043 & 0.7214 \\
+DeepLabV3-MV3-L & 11.02 & 4.70 & 165.2 & 0.9104 & 0.7956 & N/A \\
+SANet & 23.90 & 11.34 & 81.0 & 0.9489 & N/A & 0.8054 \\
+Polyp-PVT & 25.11 & 10.02 & 52.3 & 0.9830 & N/A & 0.8204 \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{minipage}{0.98\textwidth}
+\footnotesize
+Params are in millions. Dev denotes the Kvasir-SEG/CVC-ClinicDB development split. BF1 denotes boundary F1 at a 3-pixel tolerance.
+\end{minipage}
+\end{table*}

@@ -1,0 +1,26 @@
+\begin{table*}[!htbp]
+\centering
+\caption{KD ablation results. External Avg Dice is computed over ColonDB, CVC-300, ETIS, and BKAI.}
+\label{tab:kd_ablation}
+\footnotesize
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{ccc rrr}
+\toprule
+Response KD & Boundary KD & Detail align. & Dev Dice & Dev BF1 & Ext. Avg \\
+\midrule
+-- & -- & -- & 0.9232 & 0.7726 & 0.8083 \\
+\checkmark & -- & -- & 0.9241 & 0.7839 & 0.8163 \\
+-- & \checkmark & -- & 0.9328 & 0.8003 & 0.8137 \\
+-- & -- & \checkmark & 0.9257 & 0.7804 & 0.8168 \\
+\checkmark & \checkmark & -- & 0.9293 & \textbf{0.8116} & N/A \\
+\checkmark & -- & \checkmark & 0.9243 & 0.7944 & N/A \\
+-- & \checkmark & \checkmark & 0.9292 & 0.7978 & N/A \\
+\checkmark & \checkmark & \checkmark & \textbf{0.9333} & 0.8053 & \textbf{0.8252} \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{minipage}{0.98\textwidth}
+\footnotesize
+BF1 denotes boundary F1 at a 3-pixel tolerance. External Avg uses the four external datasets when per-dataset values are available.
+\end{minipage}
+\end{table*}
