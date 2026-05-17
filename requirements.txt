@@ -1,5 +1,5 @@
-# UD-SSL core dependencies
-# Python 3.13+ | PyTorch 2.10+ with CUDA 12
+# BDKD-Net dependencies
+# Reference setup: Python 3.13+ | PyTorch 2.10+ with CUDA 12
 torch==2.10.0
 torchvision==0.25.0
 timm==1.0.24
